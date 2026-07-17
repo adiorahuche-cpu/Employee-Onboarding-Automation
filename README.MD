@@ -28,3 +28,11 @@ Onboarding-Automation/
 | pandas                   | Data handling         |
 | openpyxl                 | Excel support         |
 | requests                 | HTTP requests         |
+
+| Sheet                | Purpose                                                                   |
+| -------------------- | ------------------------------------------------------------------------- |
+| **Form Responses 1** | Raw Google Form submissions (never edited manually)                       |
+| **Employee**         | Master employee onboarding dashboard                                      |
+| **Responses**        | Processed data for the application (optional, depending on your workflow) |
+| **logs**             | Application logs and audit trail                                          |
+| **settings**         | Configuration (folder IDs, HR email, company name, etc.)                  |
