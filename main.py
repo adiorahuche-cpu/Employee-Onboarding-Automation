@@ -1,21 +1,22 @@
-from config import Config
-from sheets.sheets_service import SheetsService
+from drive.folder_manager import FolderManager
+from models.employee import Employee
 
 
 def main():
-    print("\nConnecting to Google Sheets...\n")
 
-    service = SheetsService()
+    employee = Employee(
+        timestamp="",
+        full_name="John Doe",
+        email="john@example.com",
+        gender="Male",
+        designation_role="Software Engineer",
+        location="Lagos",
+    )
 
-    rows = service.get_all_values(Config.FORM_RESPONSES_SHEET)
+    folder = FolderManager().create_employee_folder(employee)
 
-    print(f"Connected successfully!")
-    print(f"Found {len(rows)} rows.\n")
-
-    print("First five rows:\n")
-
-    for row in rows[:5]:
-        print(row)
+    print("\nFolder created successfully!\n")
+    print(folder)
 
 
 if __name__ == "__main__":
